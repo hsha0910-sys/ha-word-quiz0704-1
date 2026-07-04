@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>학생 화면 - 단어 찾기 게임</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="joinScreen" class="card">
+      <h1>🙋 학생 입장</h1>
+      <p class="subtitle">이름을 입력하고 게임에 참여하세요.</p>
+      <input id="nicknameInput" type="text" placeholder="이름 입력" maxlength="12" />
+      <button id="joinBtn" class="primary">입장하기</button>
+      <a class="back-link" href="index.html">처음 화면으로</a>
+    </section>
+
+    <section id="gameScreen" class="hidden">
+      <header class="scorebar">
+        <div>주제 <b id="topicLabel">대기중</b></div>
+        <div>남은 시간 <b id="timeLabel">60</b>초</div>
+        <div>내 점수 <b id="scoreLabel">0</b>점</div>
+      </header>
+
+      <section class="card center">
+        <h2 id="message">강사님이 게임을 시작할 때까지 기다려 주세요.</h2>
+      </section>
+
+      <section id="wordBoard" class="word-board"></section>
+
+      <section id="rankScreen" class="rank-screen hidden"></section>
+    </section>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="student.js"></script>
+</body>
+</html>

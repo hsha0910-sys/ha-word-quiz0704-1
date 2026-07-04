@@ -1,0 +1,12 @@
+{
+  "game": {
+    "status": "waiting",
+    "topic": "fruit",
+    "shuffleInterval": 5,
+    "timeLeft": 60,
+    "words": [],
+    "visibleWords": [],
+    "players": {},
+    "ranking": []
+  }
+}
